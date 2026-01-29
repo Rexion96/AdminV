@@ -90,7 +90,7 @@ php artisan migrate
 php artisan db:seed
 ```
 
-This will create sample categories.
+This will create sample admin and product categories.
 
 ### 6. Start Development Server
 
