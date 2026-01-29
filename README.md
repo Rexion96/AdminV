@@ -92,24 +92,7 @@ php artisan db:seed
 
 This will create sample categories.
 
-### 6. Create Admin User
-
-You can use Laravel Tinker to create an admin user:
-
-```bash
-php artisan tinker
-```
-
-```php
-$user = \App\Models\User::create([
-    'name' => 'Admin',
-    'email' => 'admin@example.com',
-    'password' => bcrypt('password'),
-    'is_admin' => true,
-]);
-```
-
-### 7. Start Development Server
+### 6. Start Development Server
 
 ```bash
 php artisan serve
